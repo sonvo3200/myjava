@@ -1,0 +1,6 @@
+{
+  "name": "MicroEmu Web",
+  "description": "Trình giả lập J2ME lõi MicroEmulator tối giản với màn hình 240×320 và bàn phím cơ bản.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
